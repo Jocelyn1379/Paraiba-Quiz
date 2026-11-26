@@ -70,7 +70,7 @@ Contribuições são sempre bem-vindas! Se você tiver sugestões de melhorias, 
 
 ## 📧 Contato
 
-[Jocelyn de Souza Pontes] - [jocelynsouza1@gmail.com] - [Seu LinkedIn (Opcional)](www.linkedin.com/in/jocelyn-souza-dev) - [Seu GitHub](https://github.com/SEU-USUARIO)
+[Jocelyn de Souza Pontes] - [jocelynsouza1@gmail.com] - [www.linkedin.com/in/jocelyn-souza-dev] - [Seu GitHub](https://github.com/SEU-USUARIO)
 
 ---
 
